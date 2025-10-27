@@ -1,0 +1,11 @@
+Candidate Name: Alice Johnson
+Expertise: Python, Machine Learning, Data Analysis
+Experience: 5 years working with Python to develop and deploy machine learning models. Strong expertise in data cleaning and visualization.
+
+Candidate Name: Bob Williams
+Expertise: Project Management, Team Leadership, Budgeting
+Experience: 10 years of experience managing large-scale software projects. Excellent communication and organizational skills.
+
+Candidate Name: Carol Davis
+Expertise: Content Writing, Editing, SEO
+Experience: 7 years as a professional content editor. Proficient in creating engaging blog posts and website content, with a deep understanding of SEO best practices.
